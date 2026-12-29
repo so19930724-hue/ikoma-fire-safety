@@ -1,61 +1,201 @@
+```html
 <!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="消防安全情報">
-<meta name="theme-color" content="#c62828">
+<meta name="apple-mobile-web-app-title" content="IKOMA FIRE SAFETY">
+<meta name="theme-color" content="#101722">
 
 <title>IKOMA FIRE SAFETY</title>
 
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: sans-serif;
-  background: #f5f5f5;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Helvetica Neue", "Noto Sans JP", sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(255,107,53,0.10), transparent 45%),
+    linear-gradient(145deg, #101722, #080d14);
+  color: #ffffff;
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
-  text-align: center;
+  padding: 30px 20px;
 }
 
 .container {
-  width: 85%;
-  max-width: 400px;
-  background: white;
-  padding: 35px 20px;
-  border-radius: 20px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-}
-
-.logo {
-  font-size: 65px;
-  margin-bottom: 10px;
-}
-
-h1 {
-  color: #c62828;
-  font-size: 23px;
-  letter-spacing: 2px;
-}
-
-p {
-  color: #555;
-  font-size: 14px;
-}
-
-button {
-  background: #c62828;
-  color: white;
-  border: none;
-  border-radius: 12px;
-  padding: 17px;
   width: 100%;
+  max-width: 440px;
+  text-align: center;
+}
+
+/* エンブレム */
+
+.emblem {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgba(255,107,53,0.5);
+  border-radius: 28px;
+  background: linear-gradient(145deg, #202d3c, #111a26);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.35);
+}
+
+.emblem svg {
+  width: 70px;
+  height: 70px;
+}
+
+/* タイトル */
+
+.brand {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #ffffff;
+  margin: 0;
+}
+
+.brand span {
+  color: #ff713c;
+}
+
+.subtitle {
+  margin-top: 13px;
+  color: #b8c2cf;
+  font-size: 14px;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+/* 区切り線 */
+
+.divider {
+  width: 48px;
+  height: 3px;
+  background: #ff713c;
+  margin: 30px auto;
+  border-radius: 10px;
+}
+
+/* メッセージ */
+
+.message {
+  color: #e8edf3;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.description {
+  color: #8996a6;
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+/* 投稿カード */
+
+.card {
+  background: linear-gradient(145deg, #202d3c, #182331);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 20px;
+  padding: 25px 22px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.card-label {
+  color: #ff8759;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.card-title {
   font-size: 17px;
   font-weight: bold;
-  margin-top: 25px;
+  margin-bottom: 9px;
+}
+
+.card-description {
+  color: #aab5c2;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+/* ボタン */
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 17px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff824d, #f4511e);
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 7px 22px rgba(244,81,30,0.25);
+  transition: all 0.25s ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(244,81,30,0.35);
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.arrow {
+  font-size: 20px;
+}
+
+/* フッター */
+
+.footer {
+  margin-top: 40px;
+  color: #657284;
+  font-size: 11px;
+  letter-spacing: 1px;
+  line-height: 2;
+}
+
+.footer-line {
+  width: 100%;
+  height: 1px;
+  background: rgba(255,255,255,0.08);
+  margin-bottom: 20px;
+}
+
+@media (max-width: 380px) {
+  .brand {
+    font-size: 21px;
+  }
+
+  .emblem {
+    width: 95px;
+    height: 95px;
+  }
 }
 </style>
 </head>
@@ -64,16 +204,99 @@ button {
 
 <div class="container">
 
-<div class="logo">🚒</div>
+  <!-- オリジナルエンブレム -->
+  <div class="emblem">
+    <svg viewBox="0 0 100 100" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
 
-<h1>IKOMA FIRE SAFETY</h1>
+      <path d="M50 5 L88 20 V48
+               C88 70 72 87 50 96
+               C28 87 12 70 12 48 V20 Z"
+            stroke="#FF713C"
+            stroke-width="4"
+            fill="#172433"/>
 
-<p>生駒市消防本部<br>安全情報共有システム</p>
-<button onclick="location.href='https://logoform.jp/form/8zQh/1749917'">
-ヒヤリハットを報告する
-</button>
+      <path d="M50 20
+               C43 34 58 37 48 49
+               C39 59 42 70 50 77
+               C65 69 70 57 61 44
+               C60 55 52 54 55 42
+               C57 33 50 29 50 20Z"
+            fill="#FF713C"/>
+
+      <path d="M50 49
+               C43 57 45 67 51 71
+               C57 65 59 58 50 49Z"
+            fill="#FFD0A8"/>
+
+      <path d="M29 80 H71"
+            stroke="#FF713C"
+            stroke-width="2"
+            stroke-linecap="round"/>
+
+    </svg>
+  </div>
+
+  <!-- タイトル -->
+  <h1 class="brand">
+    IKOMA <span>FIRE</span> SAFETY
+  </h1>
+
+  <div class="subtitle">
+    生駒市消防本部<br>
+    消防安全管理情報共有システム
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- メッセージ -->
+  <div class="message">
+    現場の気づきを、<br>
+    組織の安全につなぐ。
+  </div>
+
+  <div class="description">
+    日々の消防活動で気づいた危険や情報を共有し、<br>
+    安全な活動環境づくりに活用します。
+  </div>
+
+  <!-- 投稿メニュー -->
+  <div class="card">
+
+    <div class="card-label">
+      SAFETY INFORMATION
+    </div>
+
+    <div class="card-title">
+      安全情報を投稿する
+    </div>
+
+    <div class="card-description">
+      ヒヤリハットや道路狭隘箇所など、<br>
+      消防活動に関する安全情報を共有できます。
+    </div>
+
+    <a class="button"
+       href="https://logoform.jp/form/8zQh/1749917"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      投稿フォームを開く
+      <span class="arrow">→</span>
+
+    </a>
+
+  </div>
+
+  <!-- フッター -->
+  <div class="footer">
+    <div class="footer-line"></div>
+    IKOMA FIRE DEPARTMENT<br>
+    © IKOMA FIRE SAFETY
+  </div>
 
 </div>
 
 </body>
 </html>
+```
