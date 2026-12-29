@@ -1,178 +1,387 @@
-```css
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="IKOMA FIRE SAFETY">
+<meta name="theme-color" content="#101722">
+
+<title>IKOMA FIRE SAFETY</title>
+
+<style>
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  min-height: 100vh;
-  min-height: 100svh;
-  font-family: -apple-system, BlinkMacSystemFont,
-    "Helvetica Neue", "Noto Sans JP", sans-serif;
-  background:
-    radial-gradient(ellipse at 50% 20%, rgba(255,107,53,0.10), transparent 45%),
-    linear-gradient(145deg, #101722, #080d14);
-  color: #fff;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 12px 18px;
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+                 "Noto Sans JP", sans-serif;
+    background:
+        radial-gradient(ellipse at 50% 20%, rgba(255,107,53,0.10), transparent 45%),
+        linear-gradient(145deg, #101722, #080d14);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 18px;
+    text-align: center;
 }
 
 .container {
-  width: 100%;
-  max-width: 440px;
-  text-align: center;
+    width: 100%;
+    max-width: 440px;
+    text-align: center;
 }
 
 .emblem {
-  width: 76px;
-  height: 76px;
-  margin: 0 auto 12px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  border: 1px solid rgba(255,107,53,0.5);
-  border-radius: 20px;
-  background: linear-gradient(145deg, #202d3c, #111a26);
-  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255,107,53,.5);
+    border-radius: 22px;
+    background: linear-gradient(145deg, #202d3c, #111a26);
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
 }
 
 .emblem svg {
-  width: 50px;
-  height: 50px;
+    width: 50px;
+    height: 50px;
 }
 
 .brand {
-  font-size: 21px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  color: #fff;
-  margin: 0;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #fff;
+    margin: 0;
 }
 
 .brand span {
-  color: #ff713c;
+    color: #ff713c;
 }
 
 .subtitle {
-  margin-top: 7px;
-  color: #b8c2cf;
-  font-size: 12px;
-  letter-spacing: 1px;
-  line-height: 1.7;
+    margin-top: 8px;
+    color: #b8c2cf;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    line-height: 1.7;
 }
 
 .divider {
-  width: 42px;
-  height: 3px;
-  background: #ff713c;
-  margin: 15px auto;
-  border-radius: 10px;
+    width: 42px;
+    height: 3px;
+    background: #ff713c;
+    margin: 15px auto;
+    border-radius: 10px;
 }
 
 .message {
-  color: #e8edf3;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.6;
-  margin-bottom: 6px;
+    color: #e8edf3;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin-bottom: 7px;
 }
 
 .description {
-  color: #8996a6;
-  font-size: 11px;
-  line-height: 1.7;
-  margin-bottom: 17px;
+    color: #8996a6;
+    font-size: 11px;
+    line-height: 1.8;
+    margin-bottom: 17px;
 }
 
 .card {
-  background: linear-gradient(145deg, #202d3c, #182331);
-  border: 1px solid rgba(255,255,255,0.09);
-  border-radius: 17px;
-  padding: 16px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    background: linear-gradient(145deg, #202d3c, #182331);
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 18px;
+    padding: 17px 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
 }
 
 .card-label {
-  color: #ff8759;
-  font-size: 10px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  margin-bottom: 7px;
+    color: #ff8759;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 9px;
 }
 
 .card-title {
-  font-size: 15px;
-  font-weight: bold;
-  margin-bottom: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 7px;
 }
 
 .card-description {
-  color: #aab5c2;
-  font-size: 11px;
-  line-height: 1.6;
-  margin-bottom: 13px;
+    color: #aab5c2;
+    font-size: 11px;
+    line-height: 1.7;
+    margin-bottom: 15px;
 }
 
 .button {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  min-height: 48px;
-  padding: 12px;
-  border-radius: 11px;
-  background: linear-gradient(135deg, #ff824d, #f4511e);
-  color: white;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  box-shadow: 0 5px 15px rgba(244,81,30,0.25);
-  transition: all 0.25s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 48px;
+    padding: 13px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff824d, #f4511e);
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 7px 22px rgba(244,81,30,.25);
+    transition: all .25s ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(244,81,30,.35);
 }
 
 .button:active {
-  transform: scale(0.97);
+    transform: scale(.97);
 }
 
 .arrow {
-  font-size: 18px;
+    font-size: 19px;
 }
 
 .footer {
-  margin-top: 15px;
-  color: #657284;
-  font-size: 9px;
-  letter-spacing: 1px;
-  line-height: 1.7;
+    margin-top: 17px;
+    color: #657284;
+    font-size: 10px;
+    letter-spacing: 1px;
+    line-height: 1.8;
 }
 
 .footer-line {
-  width: 100%;
-  height: 1px;
-  background: rgba(255,255,255,0.08);
-  margin-bottom: 10px;
+    width: 100%;
+    height: 1px;
+    background: rgba(255,255,255,.08);
+    margin-bottom: 12px;
 }
 
-/* 小さいスマホ向け */
+/* 画面の高さが小さいスマホ向け */
 @media (max-height: 650px) {
-  body {
-    padding-top: 8px;
-    padding-bottom: 8px;
-  }
+    body {
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
 
-  .emblem {
-    width: 60px;
-    height: 60px;
-    margin-bottom: 8px;
-  }
+    .emblem {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 9px;
+        border-radius: 17px;
+    }
 
-  .emblem svg {
-    width: 40px;
-    height: 40px;
-  }
+    .emblem svg {
+        width: 40px;
+        height: 40px;
+    }
 
-  .divider
+    .brand {
+        font-size: 19px;
+    }
+
+    .subtitle {
+        margin-top: 5px;
+        font-size: 11px;
+    }
+
+    .divider {
+        margin: 10px auto;
+    }
+
+    .message {
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    .description {
+        font-size: 10px;
+        margin-bottom: 10px;
+    }
+
+    .card {
+        padding: 13px 16px;
+    }
+
+    .card-description {
+        margin-bottom: 10px;
+    }
+
+    .button {
+        min-height: 44px;
+        padding: 10px;
+    }
+
+    .footer {
+        margin-top: 10px;
+    }
+
+    .footer-line {
+        margin-bottom: 8px;
+    }
+}
+
+/* PC・タブレット向け */
+@media (min-width: 600px) {
+    .emblem {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 22px;
+    }
+
+    .emblem svg {
+        width: 65px;
+        height: 65px;
+    }
+
+    .brand {
+        font-size: 25px;
+        letter-spacing: 3px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .message {
+        font-size: 17px;
+    }
+
+    .description {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .card {
+        padding: 23px 22px;
+    }
+
+    .card-title {
+        font-size: 17px;
+    }
+
+    .card-description {
+        font-size: 12px;
+    }
+
+    .button {
+        min-height: 52px;
+        font-size: 15px;
+    }
+
+    .footer {
+        margin-top: 25px;
+        font-size: 11px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="emblem">
+        <svg viewBox="0 0 100 100" fill="none"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M50 5 L88 20 V48 C88 70 72 87 50 96
+                     C28 87 12 70 12 48 V20 Z"
+                  stroke="#FF713C"
+                  stroke-width="4"
+                  fill="#172433"/>
+
+            <path d="M50 20 C43 34 58 37 48 49
+                     C39 59 42 70 50 77
+                     C65 69 70 57 61 44
+                     C60 55 52 54 55 42
+                     C57 33 50 29 50 20Z"
+                  fill="#FF713C"/>
+
+            <path d="M50 49 C43 57 45 67 51 71
+                     C57 65 59 58 50 49Z"
+                  fill="#FFD0A8"/>
+
+            <path d="M29 80 H71"
+                  stroke="#FF713C"
+                  stroke-width="2"
+                  stroke-linecap="round"/>
+        </svg>
+    </div>
+
+    <h1 class="brand">
+        IKOMA <span>FIRE</span> SAFETY
+    </h1>
+
+    <div class="subtitle">
+        生駒市消防本部<br>
+        消防安全管理情報共有システム
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="message">
+        現場の気づきを、<br>
+        組織の安全につなぐ。
+    </div>
+
+    <div class="description">
+        日々の消防活動で気づいた危険や情報を共有し、<br>
+        安全な活動環境づくりに活用します。
+    </div>
+
+    <div class="card">
+
+        <div class="card-label">
+            SAFETY INFORMATION
+        </div>
+
+        <div class="card-title">
+            安全情報を投稿する
+        </div>
+
+        <div class="card-description">
+            ヒヤリハットや道路狭隘箇所など、<br>
+            消防活動に関する安全情報を共有できます。
+        </div>
+
+        <a class="button"
+           href="https://logoform.jp/form/8zQh/1749917"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            投稿フォームを開く
+            <span class="arrow">→</span>
+
+        </a>
+
+    </div>
+
+    <div class="footer">
+        <div class="footer-line"></div>
+        IKOMA FIRE DEPARTMENT<br>
+        © IKOMA FIRE SAFETY
+    </div>
+
+</div>
+
+</body>
+</html>
