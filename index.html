@@ -1,306 +1,210 @@
+?:::
+```html
 <!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- ページタイトル -->
-<title>IKOMA FIRE SAFETY</title>
-
-<!-- ブラウザアイコン -->
-<link rel="icon" type="image/png" href="./icon.png">
-
-<!-- iPhoneホーム画面アイコン -->
-<link rel="apple-touch-icon" href="./icon.png">
-
-<!-- Androidホーム画面設定 -->
-<link rel="manifest" href="./site.webmanifest">
-
-<!-- スマホ表示設定 -->
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="IKOMA FIRE SAFETY">
 <meta name="theme-color" content="#101722">
+
+<title>IKOMA FIRE SAFETY</title>
+
+<!-- ブラウザ・ホーム画面用アイコン -->
+<link rel="icon" type="image/png" href="./icon.png?v=3">
+<link rel="apple-touch-icon" href="./icon.png?v=3">
+<link rel="manifest" href="./site.webmanifest">
 
 <style>
 * {
     box-sizing: border-box;
 }
 
-body {
+html, body {
     margin: 0;
-    min-height: 100vh;
-    min-height: 100svh;
-    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue",
-                 "Noto Sans JP", sans-serif;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Helvetica Neue",
+        "Hiragino Kaku Gothic ProN",
+        "Yu Gothic",
+        Meiryo,
+        sans-serif;
+
     background:
-        radial-gradient(ellipse at 50% 20%, rgba(255,107,53,0.10), transparent 45%),
-        linear-gradient(145deg, #101722, #080d14);
-    color: #fff;
+        radial-gradient(
+            circle at top,
+            #26394d 0%,
+            #172433 45%,
+            #101722 100%
+        );
+
+    color: #ffffff;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 12px 18px;
-    text-align: center;
+    padding: 20px;
 }
 
 .container {
     width: 100%;
-    max-width: 440px;
-    text-align: center;
-}
-
-.emblem {
-    width: 76px;
-    height: 76px;
-    margin: 0 auto 15px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border: 1px solid rgba(255,107,53,.5);
-    border-radius: 22px;
-    background: linear-gradient(145deg, #202d3c, #111a26);
-    box-shadow: 0 10px 30px rgba(0,0,0,.35);
-}
-
-.emblem svg {
-    width: 50px;
-    height: 50px;
-}
-
-.brand {
-    font-size: 21px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    color: #fff;
-    margin: 0;
-}
-
-.brand span {
-    color: #ff713c;
-}
-
-.subtitle {
-    margin-top: 8px;
-    color: #b8c2cf;
-    font-size: 12px;
-    letter-spacing: 1.5px;
-    line-height: 1.7;
-}
-
-.divider {
-    width: 42px;
-    height: 3px;
-    background: #ff713c;
-    margin: 15px auto;
-    border-radius: 10px;
-}
-
-.message {
-    color: #e8edf3;
-    font-size: 15px;
-    font-weight: 600;
-    line-height: 1.7;
-    margin-bottom: 7px;
-}
-
-.description {
-    color: #8996a6;
-    font-size: 11px;
-    line-height: 1.8;
-    margin-bottom: 17px;
+    max-width: 520px;
+    margin: auto;
 }
 
 .card {
-    background: linear-gradient(145deg, #202d3c, #182331);
-    border: 1px solid rgba(255,255,255,.09);
-    border-radius: 18px;
-    padding: 17px 18px;
-    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 24px;
+    padding: 36px 28px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
 }
 
-.card-label {
-    color: #ff8759;
-    font-size: 10px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 9px;
-}
-
-.card-title {
-    font-size: 16px;
-    font-weight: bold;
-    margin-bottom: 7px;
-}
-
-.card-description {
-    color: #aab5c2;
-    font-size: 11px;
-    line-height: 1.7;
-    margin-bottom: 15px;
-}
-
-.button {
+/* 上部アイコン */
+.emblem {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 22px;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
-    width: 100%;
-    min-height: 48px;
-    padding: 13px;
-    border-radius: 12px;
-    background: linear-gradient(135deg, #ff824d, #f4511e);
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    box-shadow: 0 7px 22px rgba(244,81,30,.25);
-    transition: all .25s ease;
 }
 
-.button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 28px rgba(244,81,30,.35);
+.emblem img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+h1 {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin: 0 0 10px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #b9c5d2;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.catchcopy {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.description {
+    font-size: 13px;
+    color: #c2ccd6;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: block;
+    width: 100%;
+    padding: 18px 15px;
+    background: linear-gradient(135deg, #ff713c, #e94d25);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(233,77,37,0.25);
+    transition: 0.2s;
 }
 
 .button:active {
-    transform: scale(.97);
-}
-
-.arrow {
-    font-size: 19px;
+    transform: scale(0.98);
 }
 
 .footer {
-    margin-top: 17px;
-    color: #657284;
-    font-size: 10px;
-    letter-spacing: 1px;
+    margin-top: 25px;
+    font-size: 11px;
+    color: #8795a5;
     line-height: 1.8;
 }
 
-.footer-line {
-    width: 100%;
-    height: 1px;
-    background: rgba(255,255,255,.08);
-    margin-bottom: 12px;
-}
-
-/* 画面の高さが小さいスマホ向け */
-@media (max-height: 650px) {
+/* スマートフォン表示 */
+@media screen and (max-width: 480px) {
     body {
-        padding-top: 8px;
-        padding-bottom: 8px;
-    }
-
-    .emblem {
-        width: 60px;
-        height: 60px;
-        margin-bottom: 9px;
-        border-radius: 17px;
-    }
-
-    .emblem svg {
-        width: 40px;
-        height: 40px;
-    }
-
-    .brand {
-        font-size: 19px;
-    }
-
-    .subtitle {
-        margin-top: 5px;
-        font-size: 11px;
-    }
-
-    .divider {
-        margin: 10px auto;
-    }
-
-    .message {
-        font-size: 14px;
-        margin-bottom: 5px;
-    }
-
-    .description {
-        font-size: 10px;
-        margin-bottom: 10px;
+        padding: 14px;
     }
 
     .card {
-        padding: 13px 16px;
+        padding: 28px 20px;
+        border-radius: 20px;
     }
 
-    .card-description {
-        margin-bottom: 10px;
-    }
-
-    .button {
-        min-height: 44px;
-        padding: 10px;
-    }
-
-    .footer {
-        margin-top: 10px;
-    }
-
-    .footer-line {
-        margin-bottom: 8px;
-    }
-}
-
-/* PC・タブレット向け */
-@media (min-width: 600px) {
     .emblem {
-        width: 100px;
-        height: 100px;
-        margin-bottom: 22px;
+        width: 82px;
+        height: 82px;
+        margin-bottom: 18px;
     }
 
-    .emblem svg {
-        width: 65px;
-        height: 65px;
+    h1 {
+        font-size: 22px;
     }
 
-    .brand {
-        font-size: 25px;
-        letter-spacing: 3px;
-    }
-
-    .subtitle {
-        font-size: 14px;
-    }
-
-    .message {
-        font-size: 17px;
+    .catchcopy {
+        font-size: 16px;
     }
 
     .description {
-        font-size: 13px;
-        margin-bottom: 25px;
-    }
-
-    .card {
-        padding: 23px 22px;
-    }
-
-    .card-title {
-        font-size: 17px;
-    }
-
-    .card-description {
         font-size: 12px;
     }
 
     .button {
-        min-height: 52px;
-        font-size: 15px;
+        padding: 17px 12px;
+    }
+}
+
+/* 画面の高さが小さい場合 */
+@media screen and (max-height: 650px) {
+    body {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .emblem {
+        width: 65px;
+        height: 65px;
+        margin-bottom: 12px;
+    }
+
+    .subtitle {
+        margin-bottom: 18px;
+    }
+
+    .catchcopy {
+        margin-bottom: 18px;
+    }
+
+    .description {
+        margin-bottom: 18px;
     }
 
     .footer {
-        margin-top: 25px;
-        font-size: 11px;
+        margin-top: 15px;
     }
 }
 </style>
@@ -310,89 +214,49 @@ body {
 
 <div class="container">
 
-    <div class="emblem">
-        <svg viewBox="0 0 100 100" fill="none"
-             xmlns="http://www.w3.org/2000/svg">
-
-            <path d="M50 5 L88 20 V48 C88 70 72 87 50 96
-                     C28 87 12 70 12 48 V20 Z"
-                  stroke="#FF713C"
-                  stroke-width="4"
-                  fill="#172433"/>
-
-            <path d="M50 20 C43 34 58 37 48 49
-                     C39 59 42 70 50 77
-                     C65 69 70 57 61 44
-                     C60 55 52 54 55 42
-                     C57 33 50 29 50 20Z"
-                  fill="#FF713C"/>
-
-            <path d="M50 49 C43 57 45 67 51 71
-                     C57 65 59 58 50 49Z"
-                  fill="#FFD0A8"/>
-
-            <path d="M29 80 H71"
-                  stroke="#FF713C"
-                  stroke-width="2"
-                  stroke-linecap="round"/>
-        </svg>
-    </div>
-
-    <h1 class="brand">
-        IKOMA <span>FIRE</span> SAFETY
-    </h1>
-
-    <div class="subtitle">
-        生駒市消防本部<br>
-        消防安全管理情報共有システム
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="message">
-        現場の気づきを、<br>
-        組織の安全につなぐ。
-    </div>
-
-    <div class="description">
-        日々の消防活動で気づいた危険や情報を共有し、<br>
-        安全な活動環境づくりに活用します。
-    </div>
-
     <div class="card">
 
-        <div class="card-label">
-            SAFETY INFORMATION
+        <!-- icon.pngを画面上部に表示 -->
+        <div class="emblem">
+            <img src="./icon.png" alt="IKOMA FIRE SAFETY">
         </div>
 
-        <div class="card-title">
-            安全情報を投稿する
+        <h1>IKOMA FIRE SAFETY</h1>
+
+        <div class="subtitle">
+            生駒市消防本部<br>
+            消防安全管理情報共有システム
         </div>
 
-        <div class="card-description">
-            ヒヤリハットや道路狭隘箇所など、<br>
-            消防活動に関する安全情報を共有できます。
+        <div class="catchcopy">
+            現場の気づきを、<br>
+            組織の安全につなぐ。
         </div>
 
-        <a class="button"
-           href="https://logoform.jp/form/8zQh/1749917"
-           target="_blank"
-           rel="noopener noreferrer">
+        <div class="description">
+            消防活動におけるヒヤリハットや<br>
+            道路狭隘箇所などの情報を共有し、<br>
+            組織全体の安全管理につなげます。
+        </div>
 
-            投稿フォームを開く
-            <span class="arrow">→</span>
-
+        <a
+            class="button"
+            href="https://logoform.jp/form/8zQh/1749917"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            安全情報を入力する
         </a>
 
-    </div>
+        <div class="footer">
+            IKOMA FIRE SAFETY<br>
+            生駒市消防本部
+        </div>
 
-    <div class="footer">
-        <div class="footer-line"></div>
-        IKOMA FIRE DEPARTMENT<br>
-        © IKOMA FIRE SAFETY
     </div>
 
 </div>
 
 </body>
 </html>
+```
